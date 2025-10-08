@@ -1,4 +1,5 @@
-# Create project directory
+```bash
+# Create project directory 
 mkdir fastapi-omnicopy
 cd fastapi-omnicopy
 
@@ -14,7 +15,6 @@ source .venv/bin/activate
 # Create .gitignore
 echo ".venv" > .gitignore
 
-
 # Upgrade pip
 pip install --upgrade pip
 
@@ -27,7 +27,6 @@ pip install sqlmodel (SQLModel- https://sqlmodel.tiangolo.com/)
 # Save dependencies
 pip freeze > requirements.txt
 
-
 # Create main application file
 touch main.py
 
@@ -36,8 +35,8 @@ mkdir -p app
 touch app/__init__.py
 touch app/main.py
 
-
 # Run from project root (recommended)
 fastapi dev app/main.py
 
 or, Use run.sh to run the application
+```
