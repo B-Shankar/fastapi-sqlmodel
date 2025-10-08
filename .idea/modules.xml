@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/fastApi.iml" filepath="$PROJECT_DIR$/.idea/fastApi.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/fastapi-sqlmodel.iml" filepath="$PROJECT_DIR$/.idea/fastapi-sqlmodel.iml" />
     </modules>
   </component>
 </project>
