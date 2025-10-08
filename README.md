@@ -17,12 +17,16 @@ pip freeze > requirements.txt
 
 touch main.py
 
-
-# To Run
-fastapi dev main.py
-
 # With DB (SQLModel- https://sqlmodel.tiangolo.com/)
 pip install sqlmodel
 
 #update
 pip freeze > requirements.txt
+
+
+# To Run
+(.venv) PS C:\Users\B.Shankar\Desktop\Learn Python\fastapi-sqlmodel> fastapi dev app/main.py 
+
+or
+
+#run.sh
